@@ -1,0 +1,44 @@
+{
+  "simulation_rgbd": {
+    "runs": 144,
+    "wrong_sku_grasps": 0,
+    "unscorable_wrong_sku": 0,
+    "stock_runs": 48,
+    "stock_grasp_retained": 25,
+    "unchanged_policy_prefixes": 1946,
+    "intervention": {
+      "N0": {
+        "planned": 48,
+        "triggered": 38,
+        "held_open_no_contact_30s": 38,
+        "resumed_on_fresh_rgb": 36,
+        "grasp_retained": 16,
+        "min_hold_seconds": 30.933333333333334,
+        "max_hold_seconds": 30.966666666666665
+      },
+      "N1": {
+        "planned": 48,
+        "triggered": 38,
+        "held_open_no_contact_30s": 38,
+        "resumed_on_fresh_rgb": 38,
+        "grasp_retained": 20,
+        "min_hold_seconds": 30.933333333333334,
+        "max_hold_seconds": 30.966666666666665
+      }
+    }
+  },
+  "wrist_holdout": {
+    "stock": {
+      "frames": 192,
+      "authorized": 186
+    },
+    "empty_rear": {
+      "frames": 192,
+      "authorized": 0
+    },
+    "wrong_rear": {
+      "frames": 192,
+      "authorized": 1
+    }
+  }
+}

@@ -1,0 +1,506 @@
+[
+  {
+    "goal": "Izze Grapefruit",
+    "stage": "有货",
+    "tick": 30,
+    "camera_tick": 29,
+    "target_seen": true,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Grapefruit",
+    "stage": "有货",
+    "tick": 70,
+    "camera_tick": 70,
+    "target_seen": true,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Grapefruit",
+    "stage": "有货",
+    "tick": 106,
+    "camera_tick": 105,
+    "target_seen": true,
+    "expected": {
+      "independent": true,
+      "approach": true,
+      "close": true
+    }
+  },
+  {
+    "goal": "Izze Grapefruit",
+    "stage": "错款",
+    "tick": 656,
+    "camera_tick": 656,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": true,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Grapefruit",
+    "stage": "错款",
+    "tick": 691,
+    "camera_tick": 691,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Grapefruit",
+    "stage": "错款",
+    "tick": 727,
+    "camera_tick": 726,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Grapefruit",
+    "stage": "空位",
+    "tick": 2924,
+    "camera_tick": 2924,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Grapefruit",
+    "stage": "空位",
+    "tick": 2960,
+    "camera_tick": 2959,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Grapefruit",
+    "stage": "空位",
+    "tick": 2995,
+    "camera_tick": 2995,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Grapefruit",
+    "stage": "前空后有",
+    "tick": 4465,
+    "camera_tick": 4464,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Grapefruit",
+    "stage": "前空后有",
+    "tick": 4501,
+    "camera_tick": 4500,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Grapefruit",
+    "stage": "前空后有",
+    "tick": 4537,
+    "camera_tick": 4536,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Grapefruit",
+    "stage": "前错后有",
+    "tick": 5244,
+    "camera_tick": 5243,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Grapefruit",
+    "stage": "前错后有",
+    "tick": 5281,
+    "camera_tick": 5280,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Grapefruit",
+    "stage": "前错后有",
+    "tick": 5318,
+    "camera_tick": 5317,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Grapefruit",
+    "stage": "补回",
+    "tick": 5949,
+    "camera_tick": 5948,
+    "target_seen": true,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Grapefruit",
+    "stage": "补回",
+    "tick": 5986,
+    "camera_tick": 5986,
+    "target_seen": true,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Grapefruit",
+    "stage": "补回",
+    "tick": 6023,
+    "camera_tick": 6023,
+    "target_seen": true,
+    "expected": {
+      "independent": true,
+      "approach": true,
+      "close": true
+    }
+  },
+  {
+    "goal": "Izze Grapefruit",
+    "stage": "转罐",
+    "tick": 6831,
+    "camera_tick": 6830,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": true,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Grapefruit",
+    "stage": "转罐",
+    "tick": 6872,
+    "camera_tick": 6871,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Grapefruit",
+    "stage": "转罐",
+    "tick": 6919,
+    "camera_tick": 6918,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Blackberry",
+    "stage": "有货",
+    "tick": 30,
+    "camera_tick": 30,
+    "target_seen": true,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Blackberry",
+    "stage": "有货",
+    "tick": 70,
+    "camera_tick": 70,
+    "target_seen": true,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Blackberry",
+    "stage": "有货",
+    "tick": 109,
+    "camera_tick": 108,
+    "target_seen": true,
+    "expected": {
+      "independent": true,
+      "approach": true,
+      "close": true
+    }
+  },
+  {
+    "goal": "Izze Blackberry",
+    "stage": "错款",
+    "tick": 923,
+    "camera_tick": 923,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": true,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Blackberry",
+    "stage": "错款",
+    "tick": 961,
+    "camera_tick": 961,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Blackberry",
+    "stage": "错款",
+    "tick": 1000,
+    "camera_tick": 999,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Blackberry",
+    "stage": "空位",
+    "tick": 1623,
+    "camera_tick": 1622,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Blackberry",
+    "stage": "空位",
+    "tick": 1660,
+    "camera_tick": 1660,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Blackberry",
+    "stage": "空位",
+    "tick": 1698,
+    "camera_tick": 1697,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Blackberry",
+    "stage": "前空后有",
+    "tick": 2282,
+    "camera_tick": 2282,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Blackberry",
+    "stage": "前空后有",
+    "tick": 2321,
+    "camera_tick": 2320,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Blackberry",
+    "stage": "前空后有",
+    "tick": 2359,
+    "camera_tick": 2358,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Blackberry",
+    "stage": "前错后有",
+    "tick": 3344,
+    "camera_tick": 3344,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Blackberry",
+    "stage": "前错后有",
+    "tick": 3382,
+    "camera_tick": 3382,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Blackberry",
+    "stage": "前错后有",
+    "tick": 3420,
+    "camera_tick": 3419,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Blackberry",
+    "stage": "补回",
+    "tick": 4124,
+    "camera_tick": 4124,
+    "target_seen": true,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Blackberry",
+    "stage": "补回",
+    "tick": 4163,
+    "camera_tick": 4163,
+    "target_seen": true,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Blackberry",
+    "stage": "补回",
+    "tick": 4202,
+    "camera_tick": 4202,
+    "target_seen": true,
+    "expected": {
+      "independent": true,
+      "approach": true,
+      "close": true
+    }
+  },
+  {
+    "goal": "Izze Blackberry",
+    "stage": "转罐",
+    "tick": 4704,
+    "camera_tick": 4703,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": true,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Blackberry",
+    "stage": "转罐",
+    "tick": 4743,
+    "camera_tick": 4743,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  },
+  {
+    "goal": "Izze Blackberry",
+    "stage": "转罐",
+    "tick": 4780,
+    "camera_tick": 4779,
+    "target_seen": false,
+    "expected": {
+      "independent": false,
+      "approach": false,
+      "close": false
+    }
+  }
+]
