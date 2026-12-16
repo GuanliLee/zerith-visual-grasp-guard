@@ -30,7 +30,7 @@ python -m examples.replay_camera_evidence
 ```mermaid
 flowchart TD
     A["任务 SKU 和前排槽位"] --> B["YOLO 检测和前排确认"]
-    B --> C{"观测新鲜且确认目标？"}
+    B --> C{"最新画面里，前排是要抓的商品吗？"}
     C -->|满足确认条件| D["VLA 请求或现有动作队列"]
     D --> E["动作下发前逐步检查"]
     C -->|缺货、错款或证据不足| F["按状态拦合爪或清队列开爪等待"]
@@ -47,7 +47,7 @@ flowchart TD
 
 ## 仿真录像
 
-展开场景后，在本页点击播放。
+每段录像都可以在本页点击播放。
 
 <details open>
 <summary>Izze Grapefruit 四场景</summary>
@@ -60,7 +60,7 @@ https://github.com/user-attachments/assets/eb78fcd4-cef3-4533-997c-ebafeac01e17
 
 </details>
 
-<details>
+<details open>
 <summary>Bubbly Raspberry 第一槽位</summary>
 
 一直有货，中途拿走再放回，中途换成错款再换回。
@@ -71,7 +71,7 @@ https://github.com/user-attachments/assets/9417d3ce-fbda-4d70-992d-b28800746f97
 
 </details>
 
-<details>
+<details open>
 <summary>Monster White 第二槽位</summary>
 
 换槽与转罐 45° 后的三场景对比。
@@ -82,7 +82,7 @@ https://github.com/user-attachments/assets/d90ddc19-7778-4c0a-869b-e8d78889cce5
 
 </details>
 
-<details>
+<details open>
 <summary>Izze Grapefruit</summary>
 
 伸手中拿走与换错款的双视角停手及恢复。
@@ -93,7 +93,7 @@ https://github.com/user-attachments/assets/a441a9d1-72ae-4b16-86d8-6a0c3e00fb4d
 
 </details>
 
-<details>
+<details open>
 <summary>Izze Blackberry</summary>
 
 黑莓作为目标，伸手中拿走与换错款后恢复。
@@ -104,7 +104,7 @@ https://github.com/user-attachments/assets/c1a4cbf6-12d1-4d6b-bb4c-64f22a5fdb43
 
 </details>
 
-<details>
+<details open>
 <summary>Izze Grapefruit 带时间标注</summary>
 
 查看拿走、换错、开爪等待与换回正确款的时间点。
