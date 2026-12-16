@@ -116,3 +116,9 @@ https://github.com/user-attachments/assets/28423746-f58b-4c68-9e88-f734ad60d8cd
 </details>
 
 Izze 录像为专项验证，Bubbly 和 Monster White 来自 24 款仿真闭环。
+
+## 仿真场景对照图
+
+两行分别以 Izze Grapefruit 和 Izze Blackberry 为目标。三列从左到右是伸手、换成另一款、换回正确款。绿色框标出目标款，黄色外框标出占位的另一款。
+
+![两款 Izze 的伸手、换错款和换回目标款仿真对照](images/simulation-izze-wrong-item-and-target-restoration.png)
