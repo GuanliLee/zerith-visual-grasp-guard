@@ -51,7 +51,9 @@ flowchart TD
 | --- | --- |
 | [Bubbly Raspberry 第一槽位](videos/bubbly-slot0-comparison.mp4) | 一直有货，中途拿走再放回，中途换成错款再换回 |
 | [Monster White 第二槽位](videos/monster-white-slot1-comparison.mp4) | 换槽与转罐 45° 后的三场景对比 |
-| [Izze Grapefruit](videos/izze-grapefruit-stop-and-recover.mp4) | 伸手中拿走与换错款的双视角停手及恢复 |
-| [Izze Blackberry](videos/izze-blackberry-stop-and-recover.mp4) | 黑莓作为目标时的同条件复测 |
+| [Izze Grapefruit](videos/simulation-izze-grapefruit-mid-reach-stop-and-recovery.mp4) | 伸手中拿走与换错款的双视角停手及恢复 |
+| [Izze Blackberry](videos/simulation-izze-blackberry-mid-reach-stop-and-recovery.mp4) | 黑莓作为目标，伸手中拿走与换错款后恢复 |
+| [Izze Grapefruit 带时间标注](videos/simulation-izze-grapefruit-mid-reach-stop-and-recovery-annotated.mp4) | 查看拿走、换错、开爪等待与换回正确款的时间点 |
+| [Izze Grapefruit 四场景](videos/simulation-izze-grapefruit-four-scenario-closed-loop.mp4) | 起点空位、起点错款、空位补货、错款换回的头部与腕部对照 |
 
-这些录像来自仿真。两段 Izze 为专项验证，Bubbly 和 Monster White 来自后续 24 款闭环。评估计分以结果文件为准。
+这些录像来自仿真。Izze 录像为专项验证，Bubbly 和 Monster White 来自后续 24 款闭环。评估计分以结果文件为准。
