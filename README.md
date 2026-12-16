@@ -47,13 +47,72 @@ flowchart TD
 
 ## 仿真录像
 
-| 录像 | 观察重点 |
-| --- | --- |
-| [Bubbly Raspberry 第一槽位](videos/bubbly-slot0-comparison.mp4) | 一直有货，中途拿走再放回，中途换成错款再换回 |
-| [Monster White 第二槽位](videos/monster-white-slot1-comparison.mp4) | 换槽与转罐 45° 后的三场景对比 |
-| [Izze Grapefruit](videos/simulation-izze-grapefruit-mid-reach-stop-and-recovery.mp4) | 伸手中拿走与换错款的双视角停手及恢复 |
-| [Izze Blackberry](videos/simulation-izze-blackberry-mid-reach-stop-and-recovery.mp4) | 黑莓作为目标，伸手中拿走与换错款后恢复 |
-| [Izze Grapefruit 带时间标注](videos/simulation-izze-grapefruit-mid-reach-stop-and-recovery-annotated.mp4) | 查看拿走、换错、开爪等待与换回正确款的时间点 |
-| [Izze Grapefruit 四场景](videos/simulation-izze-grapefruit-four-scenario-closed-loop.mp4) | 起点空位、起点错款、空位补货、错款换回的头部与腕部对照 |
+展开场景后，在本页点击播放。
 
-这些录像来自仿真。Izze 录像为专项验证，Bubbly 和 Monster White 来自后续 24 款闭环。评估计分以结果文件为准。
+<details open>
+<summary>Izze Grapefruit 四场景</summary>
+
+起点空位、起点错款、空位补货、错款换回的头部与腕部对照。
+
+https://github.com/user-attachments/assets/eb78fcd4-cef3-4533-997c-ebafeac01e17
+
+[视频文件](videos/simulation-izze-grapefruit-four-scenario-closed-loop.mp4)
+
+</details>
+
+<details>
+<summary>Bubbly Raspberry 第一槽位</summary>
+
+一直有货，中途拿走再放回，中途换成错款再换回。
+
+https://github.com/user-attachments/assets/9417d3ce-fbda-4d70-992d-b28800746f97
+
+[视频文件](videos/bubbly-slot0-comparison.mp4)
+
+</details>
+
+<details>
+<summary>Monster White 第二槽位</summary>
+
+换槽与转罐 45° 后的三场景对比。
+
+https://github.com/user-attachments/assets/d90ddc19-7778-4c0a-869b-e8d78889cce5
+
+[视频文件](videos/monster-white-slot1-comparison.mp4)
+
+</details>
+
+<details>
+<summary>Izze Grapefruit</summary>
+
+伸手中拿走与换错款的双视角停手及恢复。
+
+https://github.com/user-attachments/assets/a441a9d1-72ae-4b16-86d8-6a0c3e00fb4d
+
+[视频文件](videos/simulation-izze-grapefruit-mid-reach-stop-and-recovery.mp4)
+
+</details>
+
+<details>
+<summary>Izze Blackberry</summary>
+
+黑莓作为目标，伸手中拿走与换错款后恢复。
+
+https://github.com/user-attachments/assets/c1a4cbf6-12d1-4d6b-bb4c-64f22a5fdb43
+
+[视频文件](videos/simulation-izze-blackberry-mid-reach-stop-and-recovery.mp4)
+
+</details>
+
+<details>
+<summary>Izze Grapefruit 带时间标注</summary>
+
+查看拿走、换错、开爪等待与换回正确款的时间点。
+
+https://github.com/user-attachments/assets/28423746-f58b-4c68-9e88-f734ad60d8cd
+
+[视频文件](videos/simulation-izze-grapefruit-mid-reach-stop-and-recovery-annotated.mp4)
+
+</details>
+
+Izze 录像为专项验证，Bubbly 和 Monster White 来自 24 款仿真闭环。
